@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "657841135743",
+    "project_id": "doandidong-63866",
+    "storage_bucket": "doandidong-63866.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657841135743:android:04d56a60b73ae3feee9f4a",
+        "android_client_info": {
+          "package_name": "com.example.do_an_di_dong"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "657841135743-o902a6tqsi689h5ktbcpvojppja1t7sk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiOrlDMD78c68euzRnm5dxz8uav2F5K9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "657841135743-o902a6tqsi689h5ktbcpvojppja1t7sk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "657841135743-ed762jcvlsd6a0qob7ibrejjhn5n1mkg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.doAnDiDong"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
